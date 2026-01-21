@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-DUVE880831MMNVLL09
+DUVE880831MMNVLL09
